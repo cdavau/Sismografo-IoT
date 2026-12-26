@@ -10,7 +10,7 @@ Sistema de monitoreo sísmico con alertas en tiempo real, basado en ESP32 y Rasp
 
 Un ESP32 con un acelerómetro MPU-6050 mide las vibraciones, las clasifica en tres niveles de severidad y activa alarmas locales (LED, buzzer y pantalla OLED). Los datos viajan por MQTT a una Raspberry Pi, que los guarda en PostgreSQL y los muestra en un dashboard web. Desde el dashboard se ven las lecturas en tiempo real, se revisa el historial de eventos, se confirman las alarmas y se ajustan los umbrales del dispositivo a distancia. También tiene un modo demo que simula sismos sin necesidad de la placa.
 
-Proyecto académico desarrollado en equipo por el Grupo N°5.
+Proyecto académico desarrollado en equipo.
 
 ## Mi contribución
 
