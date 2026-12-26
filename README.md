@@ -2,7 +2,6 @@
 
 Sistema de monitoreo sísmico con alertas en tiempo real, basado en ESP32 y Raspberry Pi, con un dashboard web.
 
-![Dashboard del Sismógrafo IoT]
 <img width="1187" height="737" alt="image" src="https://github.com/user-attachments/assets/8f157cdb-5755-48ae-9625-a323f88fe09f" />
 
 
