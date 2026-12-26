@@ -2,7 +2,9 @@
 
 Sistema de monitoreo sísmico con alertas en tiempo real, basado en ESP32 y Raspberry Pi, con un dashboard web.
 
-![Dashboard del Sismógrafo IoT](docs/img/dashboard.png)
+![Dashboard del Sismógrafo IoT]
+<img width="1187" height="737" alt="image" src="https://github.com/user-attachments/assets/8f157cdb-5755-48ae-9625-a323f88fe09f" />
+
 
 ## Descripción
 
@@ -17,7 +19,8 @@ Desarrollé el dashboard web, tanto el frontend como el backend:
 - **Frontend** (`frontend/`): la interfaz en HTML, CSS y JavaScript sin frameworks, con el inicio de sesión, el sismograma en vivo, el historial, el estado del dispositivo y los controles remotos.
 - **Backend** (`api_server.py`, `seguridad.py`, `exportar.py`): la API REST con autenticación JWT, la consulta a PostgreSQL, el envío de comandos al ESP32 por MQTT y la exportación a CSV.
 
-<img src="docs/img/login.png" alt="Pantalla de inicio de sesión" width="600">
+<img width="1025" height="645" alt="image" src="https://github.com/user-attachments/assets/60a8af88-884a-49b1-b602-ed9879b7934d" />
+
 
 ## Tecnologías
 
